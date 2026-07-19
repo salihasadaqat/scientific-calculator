@@ -1,38 +1,273 @@
-.App {
-  text-align: center;
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+    background:linear-gradient(135deg,#090909,#1b0b1b,#320a32,#590d59);
+    min-height:100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app-bg{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Navbar */
+
+.navbar{
+    background:rgba(20,20,20,.85)!important;
+    backdrop-filter:blur(20px);
+    border-bottom:2px solid #ff4da6;
 }
 
-.App-link {
-  color: #61dafb;
+.navbar-brand{
+    color:#ff69b4!important;
+    font-weight:bold;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Calculator */
+
+.calculator{
+
+    width:100%;
+    max-width:520px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+    0 0 25px rgba(255,20,147,.35),
+    0 0 60px rgba(255,105,180,.2);
+
+}
+
+/* Display */
+
+.display{
+
+    background:#111;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin-bottom:25px;
+
+    min-height:130px;
+
+    text-align:right;
+
+    overflow:hidden;
+
+    border:2px solid #ff4da6;
+
+}
+
+.expression{
+
+    color:#f8a8d4;
+
+    font-size:24px;
+
+    word-wrap:break-word;
+
+    min-height:35px;
+
+}
+
+.result{
+
+    color:#ffffff;
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    margin-top:15px;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+.buttons button{
+
+    height:70px;
+
+    border:none;
+
+    border-radius:18px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+/* Hover */
+
+.buttons button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 18px #ff4da6;
+
+}
+
+/* Click */
+
+.buttons button:active{
+
+    transform:scale(.95);
+
+}
+
+/* Numbers */
+
+.btn-primary{
+
+    background:linear-gradient(135deg,#ff4da6,#ff80bf);
+
+    color:white;
+
+}
+
+/* Scientific */
+
+.btn-info{
+
+    background:linear-gradient(135deg,#d63384,#ff4da6);
+
+    color:white;
+
+}
+
+/* Operators */
+
+.btn-dark{
+
+    background:linear-gradient(135deg,#2b2b2b,#4a4a4a);
+
+    color:#ff8ec6;
+
+}
+
+/* Equal */
+
+.btn-success{
+
+    background:linear-gradient(135deg,#ff1493,#ff69b4);
+
+    color:white;
+
+}
+
+/* Clear */
+
+.btn-danger{
+
+    background:linear-gradient(135deg,#ff1744,#ff4569);
+
+    color:white;
+
+}
+
+/* Backspace */
+
+.btn-warning{
+
+    background:linear-gradient(135deg,#ff8a00,#ffb347);
+
+    color:white;
+
+}
+
+/* Memory Buttons */
+
+.btn-secondary{
+
+    background:linear-gradient(135deg,#8e2de2,#c471ed);
+
+    color:white;
+
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff4da6;
+    border-radius:10px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.calculator{
+
+max-width:100%;
+
+padding:18px;
+
+}
+
+.buttons{
+
+gap:10px;
+
+}
+
+.buttons button{
+
+height:60px;
+
+font-size:18px;
+
+}
+
+.result{
+
+font-size:34px;
+
+}
+
+.expression{
+
+font-size:20px;
+
+}
+
 }
